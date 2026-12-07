@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "DSP Image-Caption Check",
+  "version": "0.2.0",
+  "description": "Screen a pasted image and caption with your local DSP model.",
+  "minimum_chrome_version": "114",
+  "permissions": ["sidePanel"],
+  "host_permissions": ["http://127.0.0.1:8765/*"],
+  "action": {
+    "default_title": "Open DSP image-caption checker"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "popup.html"
+  }
+}
+
