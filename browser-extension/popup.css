@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { min-width: 280px; max-width: 480px; width: 100%; margin: 0; color: #172b2d; background: #f5f8f7; font: 14px/1.45 system-ui, sans-serif; }
+main { padding: 16px; }
+h1 { margin: 0 0 4px; font-size: 19px; }
+.hint, .footnote { color: #526466; }
+.hint { margin: 0 0 12px; }
+#imagePaste { min-height: 130px; display: grid; place-items: center; padding: 10px; border: 2px dashed #8ba5a4; border-radius: 10px; background: white; color: #486365; text-align: center; cursor: pointer; }
+#imagePaste:focus { outline: 3px solid #62a6a2; outline-offset: 2px; }
+#preview { max-width: 100%; max-height: 180px; object-fit: contain; }
+.file-label { display: block; margin: 9px 0 14px; color: #315e61; cursor: pointer; }
+label[for="caption"] { display: block; margin-bottom: 5px; font-weight: 650; }
+textarea { width: 100%; resize: vertical; border: 1px solid #afc0bf; border-radius: 7px; padding: 9px; font: inherit; }
+button { width: 100%; margin-top: 12px; border: 0; border-radius: 7px; padding: 10px; color: white; background: #176d70; font: inherit; font-weight: 650; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+#status { min-height: 20px; margin: 9px 0; color: #526466; }
+#result { padding: 10px; border-radius: 8px; background: #e3eeeb; }
+#result.flagged { color: #702b13; background: #ffede3; }
+.footnote { margin: 12px 0 0; font-size: 11px; }
+
